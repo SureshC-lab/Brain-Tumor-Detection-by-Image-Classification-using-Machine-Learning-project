@@ -1,0 +1,31 @@
+{
+  "created_at": "2025-09-12T04:21:50.764488Z",
+  "figures": [
+    {
+      "source": "/mnt/data/resnet50.png",
+      "saved_as": "figure_resnet50_02_confusion_matrix_test.png",
+      "description": "ResNet50 confusion matrix (test)"
+    },
+    {
+      "source": "/mnt/data/Picture15.png",
+      "saved_as": "figure_resnet50_03_training_log.png",
+      "description": "Training loop with early stopping log"
+    },
+    {
+      "source": "/mnt/data/Picture21.png",
+      "saved_as": "figure_resnet50_04_eval_summary.png",
+      "description": "Printed validation & test summary (epoch 25)"
+    },
+    {
+      "source": "/mnt/data/Picture26.png",
+      "saved_as": "figure_resnet50_01_epoch_table.png",
+      "description": "Epoch vs validation/test metrics table"
+    },
+    {
+      "source": "/mnt/data/Picture10.png",
+      "saved_as": "figure_resnet50_05_training_log_extra.png",
+      "description": "Additional training/eval console output"
+    }
+  ],
+  "place_in_repo": "results/figures/resnet50/"
+}

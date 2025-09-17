@@ -1,0 +1,39 @@
+{
+  "created_at": "2025-09-12T04:31:31.571311Z",
+  "notes": "This manifest enumerates key files included in the final GitHub-ready export.",
+  "figures": {
+    "overall": [],
+    "inceptionv3": [],
+    "resnet50": [
+      "/mnt/data/Brain-Tumor-Classification-Repo/results/figures/resnet50/figure_resnet50_01_epoch_table.png",
+      "/mnt/data/Brain-Tumor-Classification-Repo/results/figures/resnet50/figure_resnet50_02_confusion_matrix_test.png",
+      "/mnt/data/Brain-Tumor-Classification-Repo/results/figures/resnet50/figure_resnet50_03_training_log.png",
+      "/mnt/data/Brain-Tumor-Classification-Repo/results/figures/resnet50/figure_resnet50_04_eval_summary.png",
+      "/mnt/data/Brain-Tumor-Classification-Repo/results/figures/resnet50/figure_resnet50_05_training_log_extra.png",
+      "/mnt/data/Brain-Tumor-Classification-Repo/results/figures/resnet50/resnet50_figures_manifest.json"
+    ],
+    "vgg16": [
+      "/mnt/data/Brain-Tumor-Classification-Repo/results/figures/vgg16/figure_vgg16_01_epoch_table.png",
+      "/mnt/data/Brain-Tumor-Classification-Repo/results/figures/vgg16/figure_vgg16_02_confusion_matrix_test.png",
+      "/mnt/data/Brain-Tumor-Classification-Repo/results/figures/vgg16/figure_vgg16_03_training_log.png",
+      "/mnt/data/Brain-Tumor-Classification-Repo/results/figures/vgg16/figure_vgg16_04_eval_summary.png",
+      "/mnt/data/Brain-Tumor-Classification-Repo/results/figures/vgg16/figure_vgg16_05_notebook_hparams.png",
+      "/mnt/data/Brain-Tumor-Classification-Repo/results/figures/vgg16/figure_vgg16_06_training_log_extra.png",
+      "/mnt/data/Brain-Tumor-Classification-Repo/results/figures/vgg16/figure_vgg16_07_eval_summary_dup.png",
+      "/mnt/data/Brain-Tumor-Classification-Repo/results/figures/vgg16/vgg16_figures_manifest.json"
+    ]
+  },
+  "metrics": [
+    "/mnt/data/Brain-Tumor-Classification-Repo/results/metrics/inceptionv3_eval_reports_inceptionv3_classification_report_20250420_010916.csv",
+    "/mnt/data/Brain-Tumor-Classification-Repo/results/metrics/inceptionv3_eval_reports_inceptionv3_summary_report_20250420_010916.csv",
+    "/mnt/data/Brain-Tumor-Classification-Repo/results/metrics/inceptionv3_eval_reports_inceptionv3_test_confusion_matrix_20250420_010916.csv",
+    "/mnt/data/Brain-Tumor-Classification-Repo/results/metrics/inceptionv3_eval_reports_inceptionv3_val_confusion_matrix_20250420_010916.csv",
+    "/mnt/data/Brain-Tumor-Classification-Repo/results/metrics/resnet50_results_report.csv",
+    "/mnt/data/Brain-Tumor-Classification-Repo/results/metrics/vgg16_combined_report.csv"
+  ],
+  "notebooks": [
+    "/mnt/data/Brain-Tumor-Classification-Repo/notebooks/Inception_V3.ipynb",
+    "/mnt/data/Brain-Tumor-Classification-Repo/notebooks/ResNet50_Updated.ipynb",
+    "/mnt/data/Brain-Tumor-Classification-Repo/notebooks/VGG16_epochs_Vs_Validation.ipynb"
+  ]
+}

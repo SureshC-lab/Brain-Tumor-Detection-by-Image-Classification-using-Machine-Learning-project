@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Data & large files
+data/brain_tumor_images_224/
+data/brain_tumor_images_299/
+*.zip
+
+# Model weights
+models/checkpoints/*.pt
+
+# OS / IDE
+.DS_Store
+.vscode/

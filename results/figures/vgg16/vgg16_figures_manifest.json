@@ -1,0 +1,41 @@
+{
+  "created_at": "2025-09-12T04:23:16.060350Z",
+  "figures": [
+    {
+      "source": "/mnt/data/vgg16.png",
+      "saved_as": "figure_vgg16_02_confusion_matrix_test.png",
+      "description": "VGG16 confusion matrix (test)"
+    },
+    {
+      "source": "/mnt/data/Picture16.png",
+      "saved_as": "figure_vgg16_03_training_log.png",
+      "description": "Training loop with early stopping log"
+    },
+    {
+      "source": "/mnt/data/Picture22.png",
+      "saved_as": "figure_vgg16_04_eval_summary.png",
+      "description": "Printed validation & test summary (epoch 25)"
+    },
+    {
+      "source": "/mnt/data/Picture23.png",
+      "saved_as": "figure_vgg16_01_epoch_table.png",
+      "description": "Epoch vs validation/test metrics table"
+    },
+    {
+      "source": "/mnt/data/Picture11.png",
+      "saved_as": "figure_vgg16_05_notebook_hparams.png",
+      "description": "Notebook hyperparameters & transforms"
+    },
+    {
+      "source": "/mnt/data/Picture17.png",
+      "saved_as": "figure_vgg16_06_training_log_extra.png",
+      "description": "Additional training/val console output"
+    },
+    {
+      "source": "/mnt/data/Picture27.png",
+      "saved_as": "figure_vgg16_07_eval_summary_dup.png",
+      "description": "Alt summary screenshot (kept for clarity)"
+    }
+  ],
+  "place_in_repo": "results/figures/vgg16/"
+}
